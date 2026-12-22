@@ -1,0 +1,19 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> relay@1.0.0 test:browser
+> playwright test
+
+[WebServer] (node:480) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 5 tests using 1 worker
+
+(node:494) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 test/ui.spec.js:16:1 › filter by severity, clear a search, navigate pages and sign out (8.2s)
+  ✓  2 test/ui.spec.js:38:1 › mobile service navigation and activity (5.6s)
+  ✓  3 test/ui.spec.js:54:1 › declaration, reassignment, note, resolution and refresh (10.9s)
+  ✓  4 test/ui.spec.js:86:1 › download a plain text shift handover (6.5s)
+  ✓  5 test/ui.spec.js:100:1 › a stale browser preserves its draft, shows the conflict and can retry (13.0s)
+
+  5 passed (52.5s)

@@ -1,0 +1,26 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> relay@1.0.0 test
+> node --test test/*.test.js
+
+✔ health checks Mongo and private requests require a session (444.065281ms)
+✔ cookie flags, session restore and logout invalidation (108.374536ms)
+✔ bad input does not create records (148.849818ms)
+✔ create, assign, annotate, resolve and reopen with persistent history (227.627422ms)
+✔ two concurrent writes produce one event and a conflict (107.300902ms)
+✔ repeated startup leaves the workspace intact (51.080482ms)
+✔ trims a valid title and rejects client-supplied system fields (8.601902ms)
+✔ rejects blank text and unsupported service values (1.421477ms)
+✔ requires an explanation when resolving (2.903327ms)
+✔ new records start with a declaration and a version (0.322693ms)
+✔ illegal jumps are rejected (1.313606ms)
+✔ reopening clears the resolution date (0.388145ms)
+✔ refuses an outdated update and the same owner (0.688087ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2638.456277
